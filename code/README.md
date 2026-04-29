@@ -56,8 +56,3 @@ Artifacts are written to `artifacts/`:
 - `figures/`
 - `videos/vla_drone_cinematic.mp4`
 
-## Notes
-
-- `full_ppt` matches the intended 300k-step experiment setting from the presentation.
-- `quick_debug` is the safe default so the scripts stay runnable on limited hardware.
-- The environment uses the upgraded 20-D observation space, realistic quadcopter visuals, and the master notebook's analytical semantic risk shaping.
