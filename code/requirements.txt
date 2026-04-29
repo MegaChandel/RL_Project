@@ -1,0 +1,13 @@
+gymnasium>=0.29
+pybullet
+stable-baselines3[extra]>=2.3
+torch>=2.0
+transformers>=4.35
+Pillow
+imageio[ffmpeg]
+matplotlib
+seaborn
+pyvirtualdisplay
+tensorboard
+scipy
+pandas
